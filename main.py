@@ -1,6 +1,9 @@
 import os
 
-LINE = "The 7:41 bus drove past me; through the glass, the driver mouthed 'not today.'"
+LINE = (
+    "At 7:41 my neighbor's cat sat on my car hood like a toll booth; "
+    "it only accepted payment in chin scratches."
+)
 
 
 def main():
